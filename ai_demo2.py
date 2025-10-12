@@ -1,7 +1,7 @@
 from openai import OpenAI
 
 # 必填：从服务管控页面获取对应服务的APIKey和API Base
-api_key = "sk-bkKTa5hTLfKUbdyT83C71fC3210644DbAf38C1BaC123BfC3"
+api_key = ""
 api_base = "http://maas-api.cn-huabei-1.xf-yun.com/v1"
 
 client = OpenAI(api_key=api_key, base_url=api_base)

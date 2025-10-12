@@ -4,7 +4,7 @@ import openai
 
 client = OpenAI(
     # x1
-    api_key="bibIagxmbxTgfTjyIgtz:CVkOwaCYkuEltnFHNlcU",  # 两种方式：1、http协议的APIpassword； 2、ws协议的apikey和apisecret 按照ak:sk格式拼接；
+    api_key="",  # 两种方式：1、http协议的APIpassword； 2、ws协议的apikey和apisecret 按照ak:sk格式拼接；
     base_url="https://spark-api-open.xf-yun.com/v2",
 )
 

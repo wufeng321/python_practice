@@ -1,7 +1,7 @@
 # 导入SDK，发起请求
 from openai import OpenAI
 client = OpenAI(
-        api_key="LEdDBCSmzeBkGZKcBKQj:WcfiHjtwAKWASExwoDAt",
+        api_key="",
         base_url = 'https://spark-api-open.xf-yun.com/v1' # 指向讯飞星火的请求地址
     )
 completion = client.chat.completions.create(
